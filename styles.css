@@ -1,0 +1,11 @@
+.grid-container {
+    display: flex;
+    gap: 5px; /* Space between grid cells */
+    width: 400px;
+    height: 400px;
+}
+
+.grid-item {
+  background-color: #3498db;
+  border: 1px solid #2980b9;
+}
