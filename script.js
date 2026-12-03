@@ -13,7 +13,14 @@ function createGrid(rows, cols) {
     }
 }
 
-createGrid(16, 16);
+let change = prompt("Enter a number between 1 and 100 for the grid size:");
+
+if (change >= 1 && change <= 100) {
+    container.innerHTML = '';
+    createGrid(change, change);
+} else {
+    alert("Invalid input. Please enter a number between 1 and 100.");
+}
 
 let hover = document.querySelectorAll('.row');
 
