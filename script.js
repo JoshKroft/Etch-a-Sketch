@@ -1,10 +1,16 @@
 let container = document.querySelector('.grid-container');
-let grid = document.createElement('div');
-grid.className = 'grid';
 
-for (let i = 0; i < 100; i++) {
-    let cell = document.createElement('div');
-    cell.className = 'cell';
-    grid.appendChild(cell);
+function createGrid(rows, cols) {
+    for (let i = 0; i < rows; i++) {
+        let column = document.createElement('div');
+        column.className = 'column';
+        for (let j = 0; j <= cols; j++) {
+            let row = document.createElement('div');
+            row.className = 'row';
+            column.appendChild(row);
+        }
+        container.appendChild(column);
+    }
 }
-container.appendChild(grid);
+
+createGrid(16, 16);
