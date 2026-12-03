@@ -14,3 +14,13 @@ function createGrid(rows, cols) {
 }
 
 createGrid(16, 16);
+
+let hover = document.querySelectorAll('.row');
+
+hover.forEach((event) => {
+    event.addEventListener("mouseenter", () => {
+        event.style.backgroundColor = "blue";
+    });
+});
+
+
