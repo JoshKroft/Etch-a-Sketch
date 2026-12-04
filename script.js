@@ -22,7 +22,6 @@ control.onclick = () => {
         container.innerHTML = '';
         createGrid(change, change);
         let hover = document.querySelectorAll('.row');
-
         hover.forEach((event) => {
             event.addEventListener("mouseenter", () => {
                 event.style.backgroundColor = "blue";
