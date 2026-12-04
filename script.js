@@ -13,21 +13,27 @@ function createGrid(rows, cols) {
     }
 }
 
-let change = prompt("Enter a number between 1 and 100 for the grid size:");
 
-if (change >= 1 && change <= 100) {
-    container.innerHTML = '';
-    createGrid(change, change);
-} else {
-    alert("Invalid input. Please enter a number between 1 and 100.");
-}
+const control = document.querySelector('#change button');
 
-let hover = document.querySelectorAll('.row');
+control.onclick = () => {
+    let change = prompt("Enter a number between 1 and 100 for the new grid size:");
+    if (change >= 1 && change <= 100) {
+        container.innerHTML = '';
+        createGrid(change, change);
+        let hover = document.querySelectorAll('.row');
 
-hover.forEach((event) => {
-    event.addEventListener("mouseenter", () => {
-        event.style.backgroundColor = "blue";
-    });
-});
+        hover.forEach((event) => {
+            event.addEventListener("mouseenter", () => {
+                event.style.backgroundColor = "blue";
+            });
+        });
+
+    } else {
+        alert("Invalid input. Please enter a number between 1 and 100.");
+    }
+};
+
+
 
 
